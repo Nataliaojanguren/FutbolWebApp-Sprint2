@@ -149,6 +149,9 @@ Object oSelectJugador is a cWebView
     End_Object 
 
     Procedure OnNavigateForward tWebNavigateData NavigateData Integer hoInvokingView Integer hoInvokingObject
+        
+        Send SetHeaderCaption "Listado de jugadores"
+        Send SetBreadcrumbCaption "Jugadores"
         WebSet pbRender of oNewButton to True
         WebSet pbRender of oDetailButton to True
 

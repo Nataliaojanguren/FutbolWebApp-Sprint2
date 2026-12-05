@@ -140,6 +140,9 @@ Object oSelectEquipo is a cWebView
     End_Object 
 
     Procedure OnNavigateForward tWebNavigateData NavigateData Integer hoInvokingView Integer hoInvokingObject
+        
+        Send SetHeaderCaption "Listado de equipos"
+        Send SetBreadcrumbCaption "Equipos"
         WebSet pbRender of oNewButton to True
         WebSet pbRender of oDetailButton to True
 
